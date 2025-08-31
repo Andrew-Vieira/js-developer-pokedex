@@ -1,0 +1,49 @@
+* {
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+     background-color: rgb(245, 245, 245);
+}
+
+.content {
+    width: 100vw;
+    height: 100vh;
+    padding: 1rem;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(
+    90deg,
+    #a6a877,  /* Normal */
+    #77c850,  /* Grass */
+    #ee7f30,  /* Fire */
+    #678fee,  /* Water */
+    #f7cf2e,  /* Electric */
+    #98d5d7,  /* Ice */
+    #dfbf69,  /* Ground */
+    #a98ff0,  /* Flying */
+    #a040a0,  /* Poison */
+    #bf3029,  /* Fighting */
+    #f65687,  /* Psychic */
+    #725847,  /* Dark */
+    #b8a137,  /* Rock */
+    #a8b720,  /* Bug */
+    #6e5896,  /* Ghost */
+    #b9b7cf,  /* Steel */
+    #6f38f6,  /* Dragon */
+    #f9aec7   /* Fairy */
+    );
+    box-shadow: 0px 5px 28px 6px rgba(0,0,0,0.1);
+
+}
+
+
+@media screen and (min-width: 992px) {
+    .content {
+        max-width: 992px;
+        height: auto;
+        margin: 1rem auto;
+        border-radius: 1rem;
+    }
+}
